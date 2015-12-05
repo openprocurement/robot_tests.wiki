@@ -100,10 +100,21 @@ bin/buildout
 
 #### Приклад
 
+    Default:
+        period_interval: 10
+        timeout_on_wait: 7
     Demo:
-        keywords_file: demo
-        timout_on_wait:  15
-    Demo1:
-        keywords_file: demo1
-        url: http://example.com
-        timout_on_wait:  15
+        keywords_file: demo_broker
+        timeout_on_wait: 4
+        roles:
+            tender_owner: Demo_Owner
+            provider: Demo_Provider
+            provider1: Demo_Provider1
+            viewer: Demo_Viewer
+    BoringBroker:
+        keywords_file: boring_br
+        roles:
+            tender_owner: Boring_Boss
+            viewer: Boring_Viewer
+
+В цьому прикладі для брокера `BoringBroker` не задані користувачі для ролей `provider` і `provider1`, тому через цей майданчик неможливо буде здійснити дії, для яких потрібні ці користувачі (наприклад, подати цінову пропозицію).
