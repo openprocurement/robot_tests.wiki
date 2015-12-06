@@ -30,20 +30,29 @@ bin/buildout
 
 Система Buildout завантажить компоненти та встановить усе необхідне для запуску тестів.
 
+Також виконання `bin/buildout` буває потрібним після оновлення пакету з Git, зокрема, коли змінюються версії залежностей.
+
 ## Запуск тестів
+
 Для запуску виконайте:
 
 `bin/openprocurement_tests`
 
-Якщо запустити тести без аргументів, то виконується тестування ЦБД на _**пісочниці**_ за допомогою API доступу.
+Якщо запустити тести без аргументів, то виконується тестування ЦБД на _**пісочниці**_ за допомогою доступу до API.
 
 За допомогою аргументів скрипт openprocurement_tests дає змогу перевизначити користувачів для ролей в тестах. Це дозволяє протестувати не лише ЦБД, але й різні майданчики. Запуск тестів виглядатиме так:
 
-`bin/openprocurement_tests -v role:User -v other_role:some_User`
+`bin/openprocurement_tests -v broker:BrokerName -v role:RoleName`
 
-Доступні ролі: `tender_owner`, `provider`, `provider1`, `viewer`
+Тут `BrokerName` – ім'я майданчика, що тестується, і `RoleName` – ім'я ролі, яка тестується на цьому майданчику. Решта ролей при цьому працюють безпосередньо з API.
 
-Конфігурація тестів відбувається в YAML файлах https://uk.wikipedia.org/wiki/YAML
+Доступні ролі: `tender_owner`, `provider`, `provider1`, `viewer`. Якщо вказати лише майданчик, то для нього автоматично буде вибрана роль `viewer`. Зверніть увагу: імена ролей і майданчиків чутливі до регістру.
+
+## Структура файлів і каталогів
+
+В кореневому каталозі і каталозі `op_robot_tests/` знаходяться службові файли, потрібні для запуску пакету. В каталозі `op_robot_tests/tests_files/` знаходяться основні дані – тестові сценарії, бібліотеки ключових слів, опис майданчиків, дані про користувачів тощо. Всі шляхи, наведені нижче, слід шукати в `op_robot_tests/tests_files/`.
+
+Конфігурація тестів відбувається в [YAML](https://uk.wikipedia.org/wiki/YAML) файлах.
 
 ## Користувачі
 
@@ -55,6 +64,7 @@ bin/buildout
 Усіх користувачів, що можуть бути задіяні в тестах, потрібно описати в файлі [data/users.yaml](https://github.com/openprocurement/robot_tests/blob/master/op_robot_tests/tests_files/data/users.yaml).
 
 #### Структура users.yaml
+
 У корені файла є словник `users`, який містить у собі усіх користувачів.
 Елементами словника users є користувачі, де описано їх дані у вигляді зіставлення, як описано тут: https://uk.wikipedia.org/wiki/YAML#Зіставлення+імені+та+значення
 
@@ -67,24 +77,29 @@ bin/buildout
     users:
         Demo_Owner:
             username: demo0
+            password: Password1
             broker: Demo
         Demo_User:
             broker: Demo
             username: demo1
+            password: openproc
             browser:  chrome
             size:  [640, 450]
         Demo_User1:
             broker: Demo
             username: demo2
+            password: pwd1234
             browser:  firefox
         Demo_Viewer:
             broker: Demo
             browser:  firefox
 
 ## Майданчики
+
 Опис майданчика здійснюється в файлі [data/brokers.yaml](https://github.com/openprocurement/robot_tests/blob/master/op_robot_tests/tests_files/data/brokers.yaml).
 
 #### Структура brokers.yaml
+
 У корені файла міститься список усіх майданчиків, а також словник `Default`, який містить значення за замовчуванням.
 В описі майданчика обов’язково містяться поля:
 * `keywords_file`, значенням якого є назва бібліотеки ключових слів (реалізації тестів) майданчика. Ця назва відповідає імені файла без розширення `.robot` в каталозі `brokers/`,
