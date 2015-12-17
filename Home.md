@@ -11,15 +11,25 @@
 
 ## Встановлення тестів
 
-Для роботи тестів потрібно:
+Для роботи тестів потрібні:
 * Python 2.7
+* Git
+* GCC
+* Development-версії Python 2.7, libyaml, libjpeg, zlib
 * Рекомендовано використовувати virtualenv
+
+Щоб встановити їх для Fedora, openSUSE, інших RPM-дистрибутивів:
+```
+sudo dnf install python2-devel git gcc libyaml-devel libjpeg-devel zlib-devel
+```
+Для Debian і похідних дистрибутивів (Ubuntu, Mint):
+```
+sudo apt-get install python2.7-dev git gcc libyaml-dev libjpeg-dev libz-dev
+```
 
 Для встановлення тестів:
 
-1. Завантажте репозиторій https://github.com/openprocurement/robot_tests:
-
-`git clone https://github.com/openprocurement/robot_tests.git`
+1. Завантажте репозиторій з кодом: `git clone https://github.com/openprocurement/robot_tests.git`
 
 2. Перейдіть в теку robot_tests, яку ви завантажили та виконайте:
 
@@ -31,6 +41,8 @@ bin/buildout
 Система Buildout завантажить компоненти та встановить усе необхідне для запуску тестів.
 
 Також виконання `bin/buildout` буває потрібним після оновлення пакету з Git, зокрема, коли змінюються версії залежностей.
+
+Якщо ви отримуєте помилку, пов'язану з HTTPS/SSL, встановіть в системі пакет `ca-certificates`.
 
 ## Запуск тестів
 
