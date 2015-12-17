@@ -18,10 +18,12 @@
 * Development-версії Python 2.7, libyaml, libjpeg, zlib
 * Рекомендовано використовувати virtualenv
 
-Щоб встановити їх для Fedora, openSUSE, інших RPM-дистрибутивів:
+Щоб встановити їх для Fedora:
 ```
 sudo dnf install python2-devel git gcc libyaml-devel libjpeg-devel zlib-devel
 ```
+Для openSUSE і інших RPM-дистрибутивів список пакетів такий самий, але замість `dnf` використовується інший пакетний менеджер, наприклад, `zypper`. Також пакет `python2-devel` може називатись `python-devel`.
+
 Для Debian і похідних дистрибутивів (Ubuntu, Mint):
 ```
 sudo apt-get install python2.7-dev git gcc libyaml-dev libjpeg-dev libz-dev
