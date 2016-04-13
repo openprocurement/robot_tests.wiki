@@ -31,13 +31,24 @@ sudo apt-get install python2.7-dev git gcc libyaml-dev libjpeg-dev libz-dev
 
 Для встановлення тестів:
 
-1. Завантажте репозиторій з кодом: `git clone https://github.com/openprocurement/robot_tests.git`
+1. Завантажте репозиторій з кодом та перейдіть в новостворений каталог:
 
-2. Перейдіть в теку robot_tests, яку ви завантажили та виконайте:
+```
+git clone git://github.com/openprocurement/robot_tests.git
+cd robot_tests
+```
+
+2. Перейдіть з гілки `master` на гілку `2.2.x`:
+
+```
+git checkout 2.2.x
+```
+
+3. Підготуйте середовище:
 
 ```
 python2 bootstrap.py
-bin/buildout
+bin/buildout -N
 ```
 
 Система Buildout завантажить компоненти та встановить усе необхідне для запуску тестів.
