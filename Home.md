@@ -38,10 +38,10 @@ git clone git://github.com/openprocurement/robot_tests.git
 cd robot_tests
 ```
 
- * 2. Перейдіть з гілки `master` на гілку `2.2.x`:
+ * 2. Перейдіть з гілки `master` на гілку `2.3.x`:
 
 ```
-git checkout 2.2.x
+git checkout 2.3.x
 ```
 
  * 3. Підготуйте середовище:
