@@ -7,24 +7,9 @@
 **! У випадку, якщо назва remote'у https://github.com/openprocurement/robot_tests/ відрізнається від _origin_, то замінюємо origin на цю назву тут і надалі !**
 
 (Дізнатися назву і адресу remote репозиторіїв можна командою `git remote -v`)
+
 ```
 git fetch origin
-```
-
-```
-git checkout origin/master
-```
-
-```
-git pull origin master
-```
-
-```
-git checkout origin/2.3.x
-```
-
-```
-git pull origin 2.3.x
 ```
 
 2.Шукаємо останній спільний commit для гілок **2.3.x** та **master**:
