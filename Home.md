@@ -26,7 +26,7 @@ sudo dnf install python2-devel git gcc libyaml-devel libjpeg-devel zlib-devel
 
 Для Debian і похідних дистрибутивів (Ubuntu, Mint):
 ```
-sudo apt-get install python2.7-dev git gcc libyaml-dev libjpeg-dev libz-dev
+sudo apt-get install python-minimal python2.7-dev git gcc libyaml-dev libjpeg-dev libz-dev
 ```
 
 Для встановлення тестів:
