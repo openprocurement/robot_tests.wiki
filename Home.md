@@ -69,7 +69,7 @@ bin/buildout -N
 
 За допомогою аргументів скрипт openprocurement_tests дає змогу перевизначити користувачів для ролей в тестах. Це дозволяє протестувати не лише ЦБД, але й різні майданчики. Запуск тестів виглядатиме так:
 
-`bin/openprocurement_tests -v broker:BrokerName -v role:RoleName`
+`bin/openprocurement_tests -v BROKER:BrokerName -v ROLE:RoleName`
 
 Тут `BrokerName` – ім'я майданчика, що тестується, і `RoleName` – ім'я ролі, яка тестується на цьому майданчику. Решта ролей при цьому працюють безпосередньо з API ЦБД.
 
@@ -79,15 +79,15 @@ bin/buildout -N
 
 За замовчуванням виконуються всі наявні test suite. Щоб вибрати test suite, використовуйте опцію `-s`:
 
-`bin/openprocurement_tests -s singleItemTender -s meatTender`
+`bin/openprocurement_tests -s reporting -s negotiation`
 
-В цьому прикладі буде виконано `singleItemTender.robot` і `meatTender.robot`.
+В цьому прикладі буде виконано `reporting.robot` і `negotiation.robot`.
 
 #### Вибір версії API і адреси сервера
 
 Якщо для одної з ролей використовується робота з ЦБД напряму, а не через майданчик, то можна вибрати версію API, до якої будуть надсилатись запити, і нестандартну адресу сервера. Приклад:
 ```
-bin/openprocurement_tests -v api_version:0.12 -v api_host_url:http://localhost:6543/
+bin/openprocurement_tests -v API_VERSION:0.12 -v API_HOST_URL:http://localhost:6543/
 ```
 
 ## Структура файлів і каталогів
