@@ -1,3 +1,16 @@
+#Технічні питання
+##Питання про Robot Framework, python, Selenium і т.д.
+###Как в python скрипте работать с кивордами Selenium? Чтобы, допустим, в скрипте проверить существует ли этот элемент на странице?
+selurvedu [4:49 PM]  
+    
+    from robot.libraries.BuiltIn import BuiltIn
+
+    driver = BuiltIn().get_library_instance('Selenium2Library')._current_browser()
+
+Далі так: http://selenium-python.readthedocs.io/api.html#module-selenium.webdriver.remote.webdriver
+
+Це окрім `Selenium2Library`, звичайно. А ще можна натворити всякого завдяки execute `javascript`
+
 #Загальні питання
 
 ##Синхронізація
