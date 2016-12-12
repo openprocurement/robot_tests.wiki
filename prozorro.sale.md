@@ -7,6 +7,7 @@
 * наявною документацією по ProZorro
 * документами:
    *   Зміни для автоматизованого тестування https://docs.google.com/document/d/1Sb2nduiBd9x7Na-yWIc_ozYmOgaQ4FzohjWQNKZKIz0/edit
+   *   Оновлення до акредитації 16 грудня 2016 року https://docs.google.com/document/d/130UvWyM73LHusPf1qFH_3nzTNpfsJoJfpc0ZSdGHku0/edit
    *   Сценарії скасування лоту https://docs.google.com/document/d/1jXQWVnllnNLWeOilswZzeMqXAcwKiP3ZqQoKvT_8Ruw/edit
    *   Критичність тестів https://docs.google.com/spreadsheets/d/1cUsK8CtHTj8BkonQUapm3KWNsz9HvUM22n6RcFw2uqo/edit?pli=1#gid=542791596
 * та комунікувати у slack-чатах
