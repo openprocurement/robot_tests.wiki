@@ -23,3 +23,4 @@
 * **[Автоматизований тестовий стенд та підходи по роботі з ним (презентація для ProZorro)](https://www.youtube.com/watch?v=YtGd4RvtA_4)**
 * **[Тестування взаємодії майданчиків](https://groups.google.com/forum/#!topic/open-procurement-testing/F6YBujwmHtA)**
 * **[Чат присвячений тестуванню майданчиків Прозоро.Закупівель](https://gitter.im/openprocurement/robot_tests)**
+* **[Запуск Автоматизованого тесту на власному комп'ютері](https://groups.google.com/forum/#!topic/open-procurement-testing/-7zfk1Wh9ak)**
