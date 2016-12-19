@@ -15,6 +15,7 @@
 
 
 Додаткова інформація:
+* **[Автоматизований тестовий стенд та підходи по роботі з ним (презентація для ProZorro)](https://www.youtube.com/watch?v=YtGd4RvtA_4)**
 * **[Умови проведення атестацій](https://docs.google.com/spreadsheets/d/1ZbcL5FZjzIPKL6E4jdjw1jLdkBdMVW4HmD0R2ppXYo4/edit#gid=0)**
 
 * **[ProZorro.Sale Roadmap](https://docs.google.com/spreadsheets/d/1fFwqU2lvsDmyQXk7Kd_SwE48GtZ6xkUj_F9YITfr7tA/edit)**
