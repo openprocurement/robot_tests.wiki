@@ -334,7 +334,7 @@
    в статус ``active``.
 
 
-Завантажити угоду до тендера
+**Завантажити угоду до тендера**
  * [Аргументи]  `username`  `tender_uaid`  `contract_num`  `filepath`
  * [Призначення]  Завантажує до контракту `contract_num` лоту `tender_uaid` документ,
    який знаходиться по шляху `filepath` і має `documentType` = contractSigned,
