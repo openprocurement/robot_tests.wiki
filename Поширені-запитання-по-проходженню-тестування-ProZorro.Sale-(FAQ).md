@@ -1,4 +1,6 @@
 - [Технічні питання](#Технічні-питання)
+  - [Selenium, python](#Selenium,-python)
+  - [Git](#Git)
 - [Загальні питання](#Загальні-питання)
   - [Проходження тестування](#Проходження-тестування)
     - [Питання про конкретні тесткейси](#Питання-про-конкретні-тесткейси)
@@ -11,6 +13,7 @@
 
 
 #Технічні питання
+##Selenium, python
 **Как в python скрипте работать с кивордами Selenium? Чтобы, допустим, в скрипте проверить существует ли этот элемент на странице?**
 ```text    
     from robot.libraries.BuiltIn import BuiltIn
@@ -18,6 +21,25 @@
     driver = BuiltIn().get_library_instance('Selenium2Library')._current_browser()
 ```
 Далі так: http://selenium-python.readthedocs.io/api.html#module-selenium.webdriver.remote.webdriver. Це окрім `Selenium2Library`, звичайно. А ще використовувати execute `javascript`
+
+##Git
+**Виконуємо останній крок реєстрації змін за інструкцією: https://github.com/openprocurement/robot_tests/wiki/Зміни-в-brokers.yaml-та-users.yaml На команду: `git push -u https://github.com/openprocurement/robot_tests.git ueex` отримуємо відповідь:
+`remote: Permission to openprocurement/robot_tests.git denied to marketinguub.`
+`fatal: unable to access 'https://github.com/openprocurement/robot_tests.git/': The requested URL returned error: 403`
+1. Чи там виконується перевірка і потрібно реєструвати зміни від {e-mail}
+2. Чи там взагалі команду push може виконувати тільки користувач з більшими правами**
+
+Можна зробити так: `git push назва_власного_репозиторію назва_гілки`
+А після цього відкрити ПР в https://github.com/openprocurement/robot_tests.git  репозиторій гілка, eauction-2.4.x
+
+1.Так, потрібно вказати своє ім'я та пошту, бо при кожному коміті повинна ця інформація відображатись. Це потрібно робити спочатку, як тільки встановили Git.
+
+`$ git config --global user.name "MY_NAME"`
+
+`$ git config --global user.email MY_EMAIL`
+
+2.Ні, додаткових прав не потрібно
+
 
 #Загальні питання
 ##Проходження тестування
