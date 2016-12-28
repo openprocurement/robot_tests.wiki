@@ -23,6 +23,15 @@
 ```
 Далі так: http://selenium-python.readthedocs.io/api.html#module-selenium.webdriver.remote.webdriver. Це окрім `Selenium2Library`, звичайно. А ще використовувати execute `javascript`
 
+**Получаем ошибку: `WebDriverException: Message: Can't load the profile. Profile Dir: /tmp/tmpTj7Yb2/webdriver-py-profilecopy If you specified a log_file in the FirefoxBinary constructor, check it for details.` 
+Обновили `selenium: pip install -U selenium`, но ошибка осталась. Пришлось подгружать более ранью версию firefox и так работает. Хотя стоит флаг, чтобы не проверять обновления, но все же firefox обновляться с течением времени и приходится повторять процедуру вновь**
+
+Firefox >= 48 (і Firefox 47.0.0) не підтримується в Selenium 2.x, а Robot не підтримує Selenium 3.x. (edited)
+selurvedu [4:15 PM]  
+Я всім рекомендую для автотестів ставити Firefox ESR: https://www.mozilla.org/en-US/firefox/organizations/all/
+selurvedu [4:19 PM]  
+Можливо підійде така дебка: https://packages.debian.org/jessie/firefox-esrpackages.debian.org
+
 ##Git
 **Виконуємо останній крок реєстрації змін за інструкцією: https://github.com/openprocurement/robot_tests/wiki/Зміни-в-brokers.yaml-та-users.yaml На команду: `git push -u https://github.com/openprocurement/robot_tests.git ueex` отримуємо відповідь:
 `remote: Permission to openprocurement/robot_tests.git denied to marketinguub.`
