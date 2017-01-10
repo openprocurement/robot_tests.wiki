@@ -4,6 +4,7 @@
 * **[Загальна інструкція](Загальна-інструкція-по-Robot-тестах-до-систем-ProZorro-та-ProZorro.Sale)**
 * **[Ключові слова](Перелік-ключових-слів-(ProZorro.Sale))**
 * **[Порядок проходження тестування](Проходження-тестування-для-майданчиків)**
+* **[Опис сценаріїв тестування](Опис-сценаріїв-тестування-для-ProZorro.Sale)**
 * **[Відповіді на поширені запитання](Поширені-запитання-по-проходженню-тестування-ProZorro.Sale-(FAQ))**
 * **[Умови проведення атестацій](https://docs.google.com/spreadsheets/d/1ZbcL5FZjzIPKL6E4jdjw1jLdkBdMVW4HmD0R2ppXYo4/edit#gid=0)**
 * **[ProZorro.Sale Roadmap](https://docs.google.com/spreadsheets/d/1fFwqU2lvsDmyQXk7Kd_SwE48GtZ6xkUj_F9YITfr7tA/edit)**
