@@ -24,12 +24,10 @@
 Далі так: http://selenium-python.readthedocs.io/api.html#module-selenium.webdriver.remote.webdriver. Це окрім `Selenium2Library`, звичайно. А ще використовувати execute `javascript`
 
 **Получаем ошибку: `WebDriverException: Message: Can't load the profile. Profile Dir: /tmp/tmpTj7Yb2/webdriver-py-profilecopy If you specified a log_file in the FirefoxBinary constructor, check it for details.` 
-Обновили `selenium: pip install -U selenium`, но ошибка осталась. Пришлось подгружать более ранью версию firefox и так работает. Хотя стоит флаг, чтобы не проверять обновления, но все же firefox обновляться с течением времени и приходится повторять процедуру вновь**
+Обновили `selenium: pip install -U selenium`, но ошибка осталась. Пришлось подгружать более ранью версию firefox, и так работает. Хотя стоит флаг, чтобы не проверять обновления, но все же firefox обновляется с течением времени и приходится повторять процедуру вновь**
 
-Firefox >= 48 (і Firefox 47.0.0) не підтримується в Selenium 2.x, а Robot не підтримує Selenium 3.x. (edited)
-selurvedu [4:15 PM]  
-Я всім рекомендую для автотестів ставити Firefox ESR: https://www.mozilla.org/en-US/firefox/organizations/all/
-selurvedu [4:19 PM]  
+Firefox >= 48 (і Firefox 47.0.0) не підтримується в Selenium 2.x, а Robot не підтримує Selenium 3.x. 
+Для автотестів рекомендуємо ставити Firefox ESR: https://www.mozilla.org/en-US/firefox/organizations/all/
 Можливо підійде така дебка: https://packages.debian.org/jessie/firefox-esrpackages.debian.org
 
 ##Git
@@ -41,20 +39,18 @@ selurvedu [4:19 PM]
 
 Можна зробити так: `git push назва_власного_репозиторію назва_гілки`
 А після цього відкрити ПР в https://github.com/openprocurement/robot_tests.git  репозиторій гілка, eauction-2.4.x
-
-1.Так, потрібно вказати своє ім'я та пошту, бо при кожному коміті повинна ця інформація відображатись. Це потрібно робити спочатку, як тільки встановили Git.
+Так, потрібно вказати своє ім'я та пошту, бо при кожному коміті повинна ця інформація відображатись. Це потрібно робити спочатку, як тільки встановили Git.
 
 `$ git config --global user.name "MY_NAME"`
 
 `$ git config --global user.email MY_EMAIL`
 
-2.Ні, додаткових прав не потрібно
+Додаткових прав не потрібно.
 
 ##Запуск тестів
 **В автотестах вываливается `Resolving variable '${USERS.users['ecommodity_owner'].syncpage}' failed: AttributeError: syncpage` его где то надо задать, или как с ним работать?**
-[3:45 PM] Підозрюю, що `syncpage` Ви мали прописати в `users.yaml` 
-[3:45 PM] Дякую, дійсно не вказали, а що означає цей параметр? 
-[3:53 PM] Це треба питати у майданчиків. Таке я зустрічала лише в одного майданчика. Майданчики у `users.yaml` вказують `homepage` і хто вважає за потрібне винести інші лінки, наприклад, лінк на список усіх аукціонів на сайті, то задає собі в `users.yaml` ще поля `default_page` чи схожі назви. Так і тут. У полі `syncpage` ЦЕЙ майданчик вказав собі лінк (на що треба у них питати). Ви ж можете не вказувати, головне, щоб `homepage` був.
+
+`syncpage` Ви мали прописати в `users.yaml` . Майданчики у `users.yaml` вказують `homepage`, і хто вважає за потрібне винести інші лінки, наприклад, лінк на список усіх аукціонів на сайті, то задає собі в `users.yaml` ще поля `default_page` чи схожі назви. Так і тут. У полі `syncpage` можна вказати певний лінк . Можна його і не вказувати, головне, щоб `homepage` був.
 
 #Загальні питання
 ##Проходження тестування
