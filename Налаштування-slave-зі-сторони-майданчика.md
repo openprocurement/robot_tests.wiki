@@ -15,7 +15,7 @@
 
 
 
-`# vim: filetype=sh
+```# vim: filetype=sh
 # The following commands have to be run under the root user
 sudo -i
 
@@ -103,7 +103,7 @@ chown -R jenkins-slave: .buildout/
 # Basically, that's it. Now, tell systemd to reload unit files, enable autostart of the service and try to start it
 systemctl daemon-reload
 systemctl enable jenkins-slave
-systemctl start jenkins-slave`
+systemctl start jenkins-slave```
 
 
 
