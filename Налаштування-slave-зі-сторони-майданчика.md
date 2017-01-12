@@ -32,7 +32,7 @@ apt-get install python-minimal python2.7-dev git gcc libyaml-dev libjpeg-dev lib
 cat > /etc/systemd/system/jenkins-slave.service << __EOF__
 [Unit]
 Description=Jenkins slave for testing.openprocurement.org
-Documentation=http://testing.openprocurement.org/computer/
+Documentation=https://testing.ea.openprocurement.org/computer/
 Wants=network-online.target
 
 [Service]
@@ -64,7 +64,7 @@ __EOF__
 cat > /etc/default/jenkins-slave << __EOF__
 SLAVE_NAME=
 SLAVE_SECRET=
-JENKINS_URL=http://testing.openprocurement.org
+JENKINS_URL=https://testing.ea.openprocurement.org/
 __EOF__
 
 # Then edit the last file and specify slave name and slave secret
@@ -80,7 +80,7 @@ mkdir -p /usr/local/lib/jenkins-slave && chmod 755 /usr/local/lib/jenkins-slave
 
 # Download slave.jar
 cd /usr/local/lib/jenkins-slave
-wget http://testing.openprocurement.org/jnlpJars/slave.jar
+wget https://testing.ea.openprocurement.org/jnlpJars/slave.jar
 
 # Create a new user
 useradd -r -l -m -U -s /bin/false jenkins-slave
