@@ -108,7 +108,7 @@ systemctl start jenkins-slave
 
 
 
-* На етапі, де потрібно ваказати `SLAVE_NAME` та `SLAVE_SECRET`, зверніться у Slack канал вашого майдначика з проханням надати SLAVE_NAME і SLAVE_SECRET, надавши `публічну частину вашого GPG ключа`. Як згенерувати та експортувати ключ, детально описано тут https://github.com/openprocurement/robot_tests/wiki/PGP-and-GPG.
+* На етапі, де потрібно ваказати `SLAVE_NAME` та `SLAVE_SECRET`, зверніться у Slack канал вашого майдначика з проханням надати SLAVE_NAME і SLAVE_SECRET, надавши `публічну частину вашого GPG ключа`. Як згенерувати та експортувати ключ, детально описано в розділі [PGP and GPG](https://github.com/openprocurement/robot_tests/wiki/PGP-and-GPG).
 
 * 
 
