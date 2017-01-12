@@ -12,7 +12,7 @@
 
 * Виконайти послідовно всі кроки, вказані в інструкції нижче
 
-```# vim: filetype=sh
+```# vim: filetype=sh```
 # The following commands have to be run under the root user
 sudo -i
 
