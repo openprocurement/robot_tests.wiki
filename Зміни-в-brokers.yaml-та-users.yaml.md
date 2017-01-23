@@ -15,12 +15,14 @@ git fetch origin
 Виконуємо для роботи з ProZorro:
 
 ```
+git checkout 2.3.x
 git rebase origin/2.3.x
 ```
 
 Для роботи з ProZorro.Sale:
 
 ```
+git checkout eauction-2.4.x
 git rebase origin/eauction-2.4.x
 ```
 
