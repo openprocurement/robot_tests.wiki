@@ -110,6 +110,19 @@ bin/buildout -N
 bin/openprocurement_tests -v API_VERSION:0.12 -v API_HOST_URL:http://localhost:6543/
 ```
 
+#### Перевизначення у командній стрічці параметрів представлених у файлах [data/brokers.yaml](https://github.com/openprocurement/robot_tests/blob/master/op_robot_tests/tests_files/data/brokers.yaml) та [data/users.yaml](https://github.com/openprocurement/robot_tests/blob/master/op_robot_tests/tests_files/data/users.yaml).
+
+Приклад:
+```
+-v BROKERS_PARAMS:'{"Quinta": {"intervals": {"default": {"enquiry": [0, 0], "tender": [0, 1.2], "accelerator": 1440000}}, "timeout_on_wait": 0.15}}'
+```
+```
+-v USERS_PARAMS:'{"users": {"Tender_Owner": {"api_key": "aaabbbccc000"}}}'
+```
+
+Детальніше про зміст даних визначених у файлай brokers.yaml і users.yaml представлено нижче ([структура brokers.yaml](#Структура-brokers.yaml), [структура users.yaml](#Структура-users.yaml)).
+
+
 ## Структура файлів і каталогів
 
 В кореневому каталозі і каталозі `op_robot_tests/` знаходяться службові файли, потрібні для запуску пакету. В каталозі `op_robot_tests/tests_files/` знаходяться основні дані – тестові сценарії, бібліотеки ключових слів, опис майданчиків, дані про користувачів тощо. Всі шляхи, наведені нижче, слід шукати в `op_robot_tests/tests_files/`.
