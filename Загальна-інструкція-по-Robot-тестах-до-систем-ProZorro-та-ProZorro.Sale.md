@@ -110,7 +110,7 @@ bin/buildout -N
 bin/openprocurement_tests -v API_VERSION:0.12 -v API_HOST_URL:http://localhost:6543/
 ```
 
-#### Перевизначення у командній стрічці параметрів представлених у файлах [brokers.yaml](https://github.com/openprocurement/robot_tests/blob/master/op_robot_tests/tests_files/data/brokers.yaml) та [users.yaml](https://github.com/openprocurement/robot_tests/blob/master/op_robot_tests/tests_files/data/users.yaml)
+#### Перевизначення у командному рядку параметрів представлених у файлах [brokers.yaml](https://github.com/openprocurement/robot_tests/blob/master/op_robot_tests/tests_files/data/brokers.yaml) та [users.yaml](https://github.com/openprocurement/robot_tests/blob/master/op_robot_tests/tests_files/data/users.yaml)
 
 Приклад:
 ```
