@@ -219,4 +219,4 @@ http://api-docs.openprocurement.org/uk_UA/latest/complaints-award.html#claim-sub
 * **ЦБД не реагирует ни на mode:fast-forward, ни на mode:no-auction**
 
 
-Ви використовуєте поле procurementMethodDetails а потрібно submissionMethodDetails - http://api-docs.openprocurement.org/en/latest/acceleration.html
+Ви використовуєте поле procurementMethodDetails, а потрібно submissionMethodDetails - http://api-docs.openprocurement.org/en/latest/acceleration.html
