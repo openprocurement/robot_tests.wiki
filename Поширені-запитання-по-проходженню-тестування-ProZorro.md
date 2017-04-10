@@ -225,13 +225,24 @@ http://api-docs.openprocurement.org/uk_UA/latest/complaints-award.html#claim-sub
 * **Чи додає ваш сервер опцію на акселерацію при створенні тендера, і з яким коефіцієнтом?**
 
 Колись такий блок називався single, коли були mode single і mode multi. Про це є приписка на початку brokers.yaml, датована 2016-03-02. Режиму multi більше немає, а актуальний список модів такий:
+
 belowThreshold
+
 openua
+
 openeu
+
 reporting
+
 negotiation
+
 negotiation.quick
+
 open_competitive_dialogue
+
 Як і раніше, в brokers.yaml є запис default, який використовується за замовчуванням, якщо налаштувань під якийсь режим не вказано.
+
 Зважте, що деякі procurementMethodType можуть не підтримувати акселерацію.
+
+
 
