@@ -10,6 +10,7 @@
 * **[ProZorro.Sale Roadmap](https://docs.google.com/spreadsheets/d/1fFwqU2lvsDmyQXk7Kd_SwE48GtZ6xkUj_F9YITfr7tA/edit)**
 * **Документація:**
    *  **[Зміни для автоматизованого тестування (у порівнянні з проектом ProZorro)](https://docs.google.com/document/d/1Sb2nduiBd9x7Na-yWIc_ozYmOgaQ4FzohjWQNKZKIz0/edit)**
+   * **[Оновлення до акредитації 23 травня 2017 року](https://docs.google.com/document/d/1w9KF4LiV35BJTKkersuzBWFfrxKDBwTBianmzyLwExM/edit#)**
    *  **[Оновлення до акредитації 16 січня 2017 року](https://docs.google.com/document/d/130UvWyM73LHusPf1qFH_3nzTNpfsJoJfpc0ZSdGHku0/edit)**
    *  **[Сценарії скасування лоту](https://docs.google.com/document/d/1jXQWVnllnNLWeOilswZzeMqXAcwKiP3ZqQoKvT_8Ruw/edit)**
    *  **[Критичність тестів] (https://docs.google.com/spreadsheets/d/1cUsK8CtHTj8BkonQUapm3KWNsz9HvUM22n6RcFw2uqo/edit?pli=1#gid=542791596)**
