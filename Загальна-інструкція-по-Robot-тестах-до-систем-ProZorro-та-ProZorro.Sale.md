@@ -45,10 +45,10 @@ git clone git://github.com/openprocurement/robot_tests.git
 cd robot_tests
 ```
 
- *  Для роботи з ProZorro перейдіть з гілки `master` на гілку `2.3.x`:
+ *  Для роботи з ProZorro перейдіть на гілку `master`:
 
 ```
-git checkout 2.3.x
+git checkout master
 ```
 
 Для роботи з ProZorro.Sale перейдіть з гілки `master` на гілку `eauction-2.4.x`:
@@ -75,7 +75,7 @@ bin/buildout -N
 
 Для запуску виконайте:
 
-`bin/openprocurement_tests` - для роботи з тестами по ProZorro
+`bin/op_tests` - для роботи з тестами по ProZorro. Якщо Ви працюєте з гілкою `2.3.x`, то команда запуску починається з `bin/openprocurement_tests`
 
 `bin/op_tests` - для роботи з тестами по ProZorro.Sale
 
