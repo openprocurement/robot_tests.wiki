@@ -85,10 +85,6 @@ bin/buildout -N
 
 За допомогою аргументів скрипт openprocurement_tests дає змогу перевизначити користувачів для ролей в тестах. Це дозволяє протестувати не лише ЦБД, але й різні майданчики. Запуск тестів виглядатиме так:
 
-`bin/openprocurement_tests -v BROKER:BrokerName -v ROLE:RoleName`
-
-або
-
 `bin/op_tests -v BROKER:BrokerName -v ROLE:RoleName`
 
 Тут `BrokerName` – ім'я майданчика, що тестується, і `RoleName` – ім'я ролі, яка тестується на цьому майданчику. Решта ролей при цьому працюють безпосередньо з API ЦБД.
