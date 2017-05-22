@@ -103,7 +103,7 @@ bin/buildout -N
 
 Якщо для одної з ролей використовується робота з ЦБД напряму, а не через майданчик, то можна вибрати версію API, до якої будуть надсилатись запити, і нестандартну адресу сервера. Приклад:
 ```
-bin/openprocurement_tests -v API_VERSION:0.12 -v API_HOST_URL:http://localhost:6543/
+bin/op_tests -v API_VERSION:0.12 -v API_HOST_URL:http://localhost:6543/
 ```
 
 #### Перевизначення у командному рядку параметрів представлених у файлах [brokers.yaml](https://github.com/openprocurement/robot_tests/blob/master/op_robot_tests/tests_files/data/brokers.yaml) та [users.yaml](https://github.com/openprocurement/robot_tests/blob/master/op_robot_tests/tests_files/data/users.yaml)
