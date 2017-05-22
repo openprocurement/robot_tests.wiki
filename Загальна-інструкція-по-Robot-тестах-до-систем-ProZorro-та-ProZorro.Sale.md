@@ -95,7 +95,7 @@ bin/buildout -N
 
 За замовчуванням виконуються всі наявні test suite. Щоб вибрати test suite, використовуйте опцію `-s`:
 
-`bin/openprocurement_tests -s reporting -s negotiation`
+`bin/op_tests -s reporting -s negotiation`
 
 В цьому прикладі буде виконано `reporting.robot` і `negotiation.robot`.
 
