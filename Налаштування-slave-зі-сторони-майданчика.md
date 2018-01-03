@@ -8,7 +8,7 @@ _Рекомендовані характеристики_:
 
 Для налаштування слейва та отримання доступу для проходження тестів виконайте наступні кроки:
  
-* Заповніть коротку форму з IP адресами --- https://goo.gl/forms/1nbJSmGZv5YGBoxU2. 
+* Заповніть коротку форму з IP адресами --- https://goo.gl/forms/1nbJSmGZv5YGBoxU2. (IP адреси для налаштування слейву для  ProZorro.Sale https://docs.google.com/forms/d/e/1FAIpQLSeF-jv3fDSbb1DCJ1hfLtfVYWjNT9H7dcM2xw0BI56kGyZ-HQ/viewform?c=0&w=1)
 
 * Покроково слідуйте поданій нижче інструкції
 
