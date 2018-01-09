@@ -12,21 +12,36 @@ _Рекомендовані характеристики_:
 
 * Виконайте покроково наступну інструкцію:
 
-```
-# vim: filetype=sh
-# The following commands have to be run under the root user
+```shell
+# How to set up a Jenkins slave – slave machine configuration
+
+# The following commands have to be run under the root user.
 sudo -i
 
-# install java, git, wget, Xvfb and fonts
-# For RPM-based distros (Fedora / CentOS / RHEL / openSUSE):
-dnf install chromium firefox GConf2 java-1.8.0-openjdk urw-fonts wget xorg-x11-fonts-{75dpi,100dpi,cyrillic,misc} Xvfb
+# Install Java 8 runtime, Xvfb, Firefox, Chromium, fonts and wget.
+# Then install dependencies of robot_tests package.
+#
+# For Red Hat distros and derivatives (Fedora / CentOS / RHEL):
+dnf install chromium firefox GConf2 java-1.8.0-openjdk urw-fonts wget xorg-x11-fonts-{75dpi,100dpi,cyrillic,misc} xorg-x11-server-Xvfb
 dnf install python2 python2-devel git gcc libyaml-devel libjpeg-devel redhat-rpm-config zlib-devel
-# For Deb-based distros (Debian / Ubuntu):
-apt-get install chromium-browser firefox libgconf-2-4 openjdk-8-jre wget xfonts-{75dpi,100dpi,base,cyrillic,scalable} Xvfb
+# For Debian and its derivatives (Debian / Ubuntu):
+apt-get install chromium-browser firefox libgconf-2-4 openjdk-8-jre wget xfonts-{75dpi,100dpi,base,cyrillic,scalable} xvfb
 apt-get install python-minimal python2.7-dev git gcc libyaml-dev libjpeg-dev libz-dev
+# If your distribution does not have Chromium in its repositories,
+# you can install Google Chrome from a third-party repository.
+# Usually the package is called `google-chrome` or `google-chrome-stable`.
 
-# -- This part is for systemd-enabled distros only --
-# The command below will create a systemd unit file (you need to copy and paste the whole thing, beginning with `cat` and ending with `__EOF__` 27 lines below
+# -- This part is only for distros with systemd --
+# For non-systemd distros, refer to the manual page init(1) (execute `man 1 init`)
+
+# The command below will create a systemd unit file.
+# You need to copy and paste the whole thing, beginning with `cat` and ending with `__EOF__` after the `WantedBy` line.
+# OR
+# You can simply create the file using your favourite text editor and paste everything between the two `__EOF__`s.
+# This is also relevant for all other `cat`s & `__EOF__`s described below in the text.
+
+# For Red Hat distros and derivatives, replace `/etc/default/` with `/etc/sysconfig` in the `EnvironmentFile=` line.
+# For Debian and its derivatives, leave it unchanged.
 cat > /etc/systemd/system/jenkins-slave.service << __EOF__
 [Unit]
 Description=Jenkins slave for testing.openprocurement.org
@@ -56,37 +71,40 @@ ExecStart=/usr/bin/java -jar /usr/local/lib/jenkins-slave/slave.jar -jnlpUrl ${J
 WantedBy=multi-user.target
 __EOF__
 
-# Another file that should be created
-# For RPM-based distros, replace `/etc/default/` with `/etc/sysconfig` above and below
-# For Deb-based distros, `/etc/default` is okay
+# The command below will create an environment file for the unit file provided above.
+#
+# For Red Hat distros and derivatives, replace `/etc/default/` with `/etc/sysconfig` in the file path.
+# For Debian and its derivatives, leave it unchanged.
 cat > /etc/default/jenkins-slave << __EOF__
 SLAVE_NAME=
 SLAVE_SECRET=
 JENKINS_URL=https://testing.ea.openprocurement.org/
 __EOF__
+# Then open that file with your text editor of choice and specify the slave name and secret.
 
-# Then edit the last file and specify slave name and slave secret
-# Replace `vim` with your favourite text editor
-vim /etc/default/jenkins-slave
-
-# Make it readable by root only
+# Make sure it is readable by root only.
+# Don't forget to replace `default` with `sysconfig` for Red Had distros and derivatives.
 chmod 600 /etc/default/jenkins-slave
-# -- End of systemd part --
 
-# Then, download slave.jar and put it in a place where it can be readable, but not modifiable by unprivileged user, e.g. /usr/local/lib
+# -- End of systemd-related part --
+
+# Download slave.jar and put it in a place where it would be readable,
+# but not modifiable by an unprivileged user, e.g. /usr/local/lib
 mkdir -p /usr/local/lib/jenkins-slave && chmod 755 /usr/local/lib/jenkins-slave
 
-# Download slave.jar
+# Download slave.jar and set the permissions.
 cd /usr/local/lib/jenkins-slave
 wget https://testing.ea.openprocurement.org/jnlpJars/slave.jar
+chmod 644 slave.jar
 
 # Create a new user
 useradd -r -l -m -U -s /bin/false jenkins-slave
-# Optionally, specify the nondefault home directory (e.g., /var/local/lib/jenkins-slave) using the following option
-# `-d /var/local/lib/jenkins-slave/`
+# You can specify the non-default home directory using the `-d` option,
+# (e.g., `-d /var/local/lib/jenkins-slave`), but leaving the default path
+# (`/home/jenkins-slave`) is recommended for the sake of configuration simplicity.
 
-# Go to user's home directory and add a config for zc.buildout that will enable caching
-# Remember to replace /home/jenkins-slave with something else if you used `-d` option in the previous step
+# Go to user's home directory and add a config for zc.buildout that will enable egg caching.
+# Remember to replace `/home/jenkins-slave` with something else if you have used the `-d` option in the previous step.
 cd /home/jenkins-slave
 mkdir -p .buildout/
 cat > .buildout/default.cfg << __EOF__
@@ -95,13 +113,21 @@ eggs-directory = /home/jenkins-slave/.buildout/eggs
 download-cache = /home/jenkins-slave/.buildout/download-cache
 __EOF__
 
-# Fix permissions
+# Fix the permissions.
 chown -R jenkins-slave: .buildout/
 
-# Basically, that's it. Now, tell systemd to reload unit files, enable autostart of the service and try to start it
+# Tell systemd to reload the unit files.
 systemctl daemon-reload
+# Enable autostart of the service (in case of reboot).
 systemctl enable jenkins-slave
+# Try starting it.
 systemctl start jenkins-slave
+
+# Hang on for a minute, then check whether it has successfully started.
+systemctl status jenkins-slave
+# That's it.
+
+# vim: filetype=sh
 ```
 
 * На етапі, де потрібно вказати `SLAVE_NAME` та `SLAVE_SECRET`, зверніться у Slack-канал вашого майданчика з проханням отримати `SLAVE_NAME` і `SLAVE_SECRET`, водночас надавши нам _публічну частину_ вашого PGP-ключа. Про те, як згенерувати та експортувати ключ, детально описано в розділі [PGP and GPG](https://github.com/openprocurement/robot_tests/wiki/PGP-and-GPG). В цьому ж розділі ви знайдете опис, як розшифрувати файл з отриманими від нас `SLAVE_NAME` і `SLAVE_SECRET`;
