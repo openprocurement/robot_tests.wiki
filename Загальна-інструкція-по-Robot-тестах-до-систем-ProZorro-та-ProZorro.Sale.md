@@ -52,15 +52,15 @@ git checkout master
 ```
 
 Для роботи з ProZorro.Sale CDB1 перейдіть з гілки `master` на гілку `eauction-awarding-2.1`:
-
-
+```
+git checkout eauction-awarding-2.1
 ```
 Для роботи з ProZorro.Sale CDB2 перейдіть з гілки `master` на гілку `eauction_cdb2`:
+```
+git checkout eauction_cdb2
+```
 
 
-```
-git checkout eauction-2.4.x
-```
 
  *  Підготуйте середовище:
 
