@@ -51,7 +51,11 @@ cd robot_tests
 git checkout master
 ```
 
-Для роботи з ProZorro.Sale перейдіть з гілки `master` на гілку `eauction-2.4.x`:
+Для роботи з ProZorro.Sale CDB1 перейдіть з гілки `master` на гілку `eauction-awarding-2.1`:
+
+
+```
+Для роботи з ProZorro.Sale CDB2 перейдіть з гілки `master` на гілку `eauction_cdb2`:
 
 
 ```
@@ -75,9 +79,7 @@ bin/buildout -N
 
 Для запуску виконайте:
 
-`bin/op_tests` - для роботи з тестами по ProZorro. Якщо Ви працюєте з гілкою `2.3.x`, то команда запуску починається з `bin/openprocurement_tests`
-
-`bin/op_tests` - для роботи з тестами по ProZorro.Sale
+`bin/op_tests`
 
 Якщо запустити тести без аргументів, то виконується тестування ЦБД на _**пісочниці**_ за допомогою доступу до API.
 
