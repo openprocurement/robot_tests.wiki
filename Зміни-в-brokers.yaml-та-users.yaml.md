@@ -22,8 +22,8 @@ git rebase origin/2.3.x
 Для роботи з ProZorro.Sale:
 
 ```
-git checkout eauction-2.4.x
-git rebase origin/eauction-2.4.x
+git checkout eauction-awarding-2.1
+git rebase origin/eauction-awarding-2.1
 ```
 
 * **Створюємо нову гілку і переходимо на неї:**
@@ -55,5 +55,5 @@ git push НАЗВА_СВОГО_REMOTE НАЗВА_МАЙДАНЧИКА_ЛАТИН
 ```
 
 * **Заходимо на github в свій репозиторій і перемикаємось на гілку `НАЗВА_МАЙДАНЧИКА_ЛАТИНСЬКИМИ_МАЛЕНЬКИМИ_БУКВАМИ`.**
-* **З цієї гілки створюємо pull-request в гілку _2.3.х_ у випадку роботи з ProZorro, або у гілку _eauction-2.4.x_ для роботи з ProZorro.Sale.**
+* **З цієї гілки створюємо pull-request в гілку _2.3.х_ у випадку роботи з ProZorro, або у гілку _eauction-awarding-2.1_ для роботи з ProZorro.Sale.**
 * **Посилання на новий ПР потрібно скинути у slack канал вашого майданчика.**
