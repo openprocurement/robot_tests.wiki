@@ -15,9 +15,8 @@ git fetch origin
 Виконуємо для роботи з ProZorro:
 
 ```
-git checkout 2.3.x
-git rebase origin/2.3.x
-```
+git checkout master
+git rebase origin/master```
 
 Для роботи з ProZorro.Sale:
 
@@ -55,5 +54,5 @@ git push НАЗВА_СВОГО_REMOTE НАЗВА_МАЙДАНЧИКА_ЛАТИН
 ```
 
 * **Заходимо на github в свій репозиторій і перемикаємось на гілку `НАЗВА_МАЙДАНЧИКА_ЛАТИНСЬКИМИ_МАЛЕНЬКИМИ_БУКВАМИ`.**
-* **З цієї гілки створюємо pull-request в гілку _2.3.х_ у випадку роботи з ProZorro, або у гілку _eauction-awarding-2.1_ для роботи з ProZorro.Sale.**
+* **З цієї гілки створюємо pull-request в гілку master у випадку роботи з ProZorro, або у гілку _eauction-awarding-2.1_ для роботи з ProZorro.Sale.**
 * **Посилання на новий ПР потрібно скинути у slack канал вашого майданчика.**
