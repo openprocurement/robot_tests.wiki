@@ -16,7 +16,8 @@ git fetch origin
 
 ```
 git checkout master
-git rebase origin/master```
+git rebase origin/master
+```
 
 Для роботи з ProZorro.Sale:
 
