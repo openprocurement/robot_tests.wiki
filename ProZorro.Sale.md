@@ -13,8 +13,8 @@
    * **[Оновлення до акредитації 23 травня 2017 року](https://docs.google.com/document/d/1w9KF4LiV35BJTKkersuzBWFfrxKDBwTBianmzyLwExM/edit#)**
    *  **[Оновлення до акредитації 16 січня 2017 року](https://docs.google.com/document/d/130UvWyM73LHusPf1qFH_3nzTNpfsJoJfpc0ZSdGHku0/edit)**
    *  **[Сценарії скасування лоту](https://docs.google.com/document/d/1jXQWVnllnNLWeOilswZzeMqXAcwKiP3ZqQoKvT_8Ruw/edit)**
+   *  **[Оновлені сценарії для awarding-3.0](https://docs.google.com/document/d/1dKnpxa_N6teSB08N2QI1qCtDpbFBdaNmZy0EAZyzVKU)**
    *  **[Критичність тестів] (https://docs.google.com/spreadsheets/d/1cUsK8CtHTj8BkonQUapm3KWNsz9HvUM22n6RcFw2uqo/edit?pli=1#gid=542791596)**
-   *  **Awarding 3.0 (автоматичне визначення переможця)**  Код для тестування awarding 3.0 можна знайти в головному репозиторії https://github.com/openprocurement/robot_tests/, гілка eauction-awarding-2.1
 
 Стара документація (приклади з ProZorro). Можливо буде корисним:
 * **[Опис Автоматизаційного Тестування проекту PROZZORO командою SoftServe 
