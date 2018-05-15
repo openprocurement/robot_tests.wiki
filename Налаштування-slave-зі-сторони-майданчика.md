@@ -23,10 +23,10 @@ sudo -i
 #
 # For Red Hat distros and derivatives (Fedora / CentOS / RHEL):
 dnf install chromium firefox GConf2 java-1.8.0-openjdk urw-fonts wget xorg-x11-fonts-{75dpi,100dpi,cyrillic,misc} xorg-x11-server-Xvfb
-dnf install python2 python2-devel git gcc libyaml-devel libjpeg-devel redhat-rpm-config zlib-devel
+dnf install python2 python2-devel git gcc libffi-devel libjpeg-devel libyaml-devel redhat-rpm-config zlib-devel
 # For Debian and its derivatives (Debian / Ubuntu):
 apt-get install chromium-browser firefox libgconf-2-4 openjdk-8-jre wget xfonts-{75dpi,100dpi,base,cyrillic,scalable} xvfb
-apt-get install python-minimal python2.7-dev git gcc libyaml-dev libjpeg-dev libz-dev
+apt-get install python-minimal python2.7-dev git gcc libffi-dev libjpeg-dev libyaml-dev libz-dev
 # If your distribution does not have Chromium in its repositories,
 # you can install Google Chrome from a third-party repository.
 # Usually the package is called `google-chrome` or `google-chrome-stable`.

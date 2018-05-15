@@ -21,19 +21,19 @@
 * Python 2.7
 * Git
 * GCC
-* Development-версії Python 2.7, libyaml, libjpeg, zlib
+* Development-версії Python 2.7, libffi, libjpeg, libyaml, zlib
 * Для Fedora / CentOS / RHEL потрібен пакет redhat-rpm-config
 * Рекомендовано використовувати virtualenv
 
 Щоб встановити їх для Fedora:
 ```
-sudo dnf install python2-devel git gcc libyaml-devel libjpeg-devel redhat-rpm-config zlib-devel
+sudo dnf install python2-devel git gcc libffi-devel libjpeg-devel libyaml-devel redhat-rpm-config zlib-devel
 ```
 Для openSUSE і інших RPM-дистрибутивів список пакетів такий самий, але замість `dnf` використовується інший пакетний менеджер, наприклад, `zypper`. Також пакет `python2-devel` може називатись `python-devel`.
 
 Для Debian і похідних дистрибутивів (Ubuntu, Mint):
 ```
-sudo apt-get install python-minimal python2.7-dev git gcc libyaml-dev libjpeg-dev libz-dev
+sudo apt-get install python-minimal python2.7-dev git gcc libffi-dev libjpeg-dev libyaml-dev libz-dev
 ```
 
 Для встановлення тестів:
