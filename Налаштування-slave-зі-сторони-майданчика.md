@@ -42,7 +42,7 @@ apt-get install python-minimal python2.7-dev git gcc libffi-dev libjpeg-dev liby
 
 # For Red Hat distros and derivatives, replace `/etc/default/` with `/etc/sysconfig` in the `EnvironmentFile=` line.
 # For Debian and its derivatives, leave it unchanged.
-cat > /etc/systemd/system/jenkins-slave.service << __EOF__
+cat > /etc/systemd/system/jenkins-slave.service << '__EOF__'
 [Unit]
 Description=Jenkins slave for testing.openprocurement.org
 Documentation=https://testing.ea.openprocurement.org/computer/
@@ -75,7 +75,7 @@ __EOF__
 #
 # For Red Hat distros and derivatives, replace `/etc/default/` with `/etc/sysconfig` in the file path.
 # For Debian and its derivatives, leave it unchanged.
-cat > /etc/default/jenkins-slave << __EOF__
+cat > /etc/default/jenkins-slave << '__EOF__'
 SLAVE_NAME=
 SLAVE_SECRET=
 JENKINS_URL=https://testing.ea.openprocurement.org/
@@ -107,7 +107,7 @@ useradd -r -l -m -U -s /bin/false jenkins-slave
 # Remember to replace `/home/jenkins-slave` with something else if you have used the `-d` option in the previous step.
 cd /home/jenkins-slave
 mkdir -p .buildout/
-cat > .buildout/default.cfg << __EOF__
+cat > .buildout/default.cfg << '__EOF__'
 [buildout]
 eggs-directory = /home/jenkins-slave/.buildout/eggs
 download-cache = /home/jenkins-slave/.buildout/download-cache
