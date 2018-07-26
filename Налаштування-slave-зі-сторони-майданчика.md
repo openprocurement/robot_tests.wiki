@@ -8,7 +8,7 @@ _Рекомендовані характеристики_:
 
 Для налаштування слейва та отримання доступу для проходження тестів виконайте наступні кроки:
 
-* Заповніть коротку [форму](https://docs.google.com/forms/d/e/1FAIpQLSeF-jv3fDSbb1DCJ1hfLtfVYWjNT9H7dcM2xw0BI56kGyZ-HQ/viewform?c=0&w=1) на запит доступу до тестового стенду;
+* Заповніть коротку [форму](https://docs.google.com/forms/d/13j6Oha1to9n99riLxZsU6NfTfDNWYCuWdtvZ97xODZM/viewform?edit_requested=true) на запит доступу до тестового стенду;
 
 * Виконайте покроково наступну інструкцію:
 
